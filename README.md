@@ -192,11 +192,13 @@ int main(void)
 
 
 <img width="1001" height="842" alt="image" src="https://github.com/user-attachments/assets/b323cb98-7373-4da8-a15a-0f6bf73a4ef1" />
-
-
  ## Result :
 
  The ADC successfully reads the analog input value from the STM32 board and transmits the converted digital value through UART at 115200 baud rate. The values are displayed continuously in the serial terminal.
  
+
+
+
+
 
 
